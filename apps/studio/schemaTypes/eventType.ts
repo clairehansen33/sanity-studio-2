@@ -37,6 +37,7 @@ export const eventType = defineType({
       name: 'date',
       type: 'datetime',
       group: 'editorial',
+      description: 'Hi hi hi hi',
     }),
     defineField({
       name: 'doorsOpen',
